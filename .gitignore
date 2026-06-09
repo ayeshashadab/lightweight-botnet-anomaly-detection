@@ -1,0 +1,66 @@
+# 
+# Python
+# 
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 
+# Virtual Environments
+# 
+.venv/
+venv/
+env/
+
+# 
+# Jupyter Notebooks
+# 
+.ipynb_checkpoints/
+
+# 
+# Datasets
+# 
+dataset_raw/
+dataset_processed/
+
+# Large CSV files
+notebooks/test_samples.csv
+
+# 
+# Model Files
+#
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.joblib
+
+# Ignore large pickle files only
+*.pkl
+
+# 
+# Archives
+# 
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# 
+# Logs
+#
+*.log
+
+# 
+# VS Code
+# 
+.vscode/
+
+# 
+# OS Files
+#
+.DS_Store
+Thumbs.db
+desktop.ini
