@@ -1,5 +1,5 @@
 # Network Botnet & Anomaly Detection —  UI
-## COC6919 | Ayesha Shadab | M.Tech CSE
+
 
 ---
 
@@ -74,4 +74,4 @@ demo.launch(share=True)
 
 ---
 
-*COC6919 · Hybrid ML Framework · Network Anomaly Detection · 2025*
+*· Hybrid ML Framework · Network Anomaly Detection · 2026*
